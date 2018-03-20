@@ -8,28 +8,27 @@ The workflow is described in terms of the components developed for each stage.
 * **Set [internal gains](https://github.com/architecture-building-systems/hive/wiki/Internal-Gains)**
 * **[Simulate](https://github.com/architecture-building-systems/hive/wiki/Simulate)**
 
-# Feature Wishlist
- * [x] Faster Irradiation simulation in Ladybug
+# To-do list
+
+ * [x] Native irradiation calculations
+ * [ ] Automate the saving procedure for grasshopper userobjects (see Ladybug_Export Ladybug component)
  * [ ] Results export component
  * [ ] Result visualisation (graphs) in Rhino
- * [ ] Automate the saving procedure for grasshopper userobjects (see Ladybug_Export Ladybug component)
- * [ ] Better connecion to dependent repositories (RC_BuildingSimulator and ASF_Control)
-
-# New Developer Guide
-For all future developers, here's [a handy set of tutorials to making Ladybug Components](https://www.youtube.com/playlist?list=PLkjfDmSc5Orxq-f_fbmu_HV4tE2ZPIdaC), by Mostapha Sadeghipour Roudsari. This approach is r Hive.
-
-Developer wishlist:
- * Automatically detect changes to the main branch of RC_BuildingSimulator and update the BuildingPhysics, EmissionSystems and SupplySystems components.
-
--          Add ASF Design tool (Shading + PV) check with Joan.
--          Create new design cases (Amr)
--          Add Joan’s new radiation script
+ * [ ] Better connecion to dependent repositories (RC_BuildingSimulator and ASF_Control), maybe add notifications when these repositories undergo important updates.
+ * [ ] Implement self-shading for shade geometry, which outputs an incident irradiation value.
+ * [ ] Develop the lighting calculations.
+ * [ ] Add adaptive thermal comfort
 
 # Testing
-
-* Check Inputs
+* Irradiation
+  - [ ] _Check sun position calculations against Ladybug_
+  - [ ] _Test shadow geometry for all hours_ 
+  - [ ] _Test solar gains irradiation against ladybug_
   - [ ] _Check if incident irradiation corresponds to zone geometry_
   - [ ] _Check how solar gains are being calculated from incident irradiation_
+  - [ ] _Test polysurface window vs surface window, and multiple shading geometries_
+
+* Internal gains
   - [ ] _Check if Occupancy schedules and internal gains fall within a reasonable range_
   - [ ] _Check sensitivity of all inputs_
 
@@ -38,11 +37,12 @@ Developer wishlist:
   - [x] _Replicate single-hour Python unit tests on GH model_
   - [ ] _Run simulation in Python using inputs from GH model. Assert results equal to grasshopper outputs_
 
-* Usability
+# Use Cases
   - [ ] _Come up with use cases_
   - [ ] _Implement in assignment workflows_
 
-# Feature Wishlist
+# New Developer Guide
+For all future developers, here's [a handy set of tutorials to making Ladybug Components](https://www.youtube.com/playlist?list=PLkjfDmSc5Orxq-f_fbmu_HV4tE2ZPIdaC), by Mostapha Sadeghipour Roudsari. This approach is r Hive.
 
 # Python Compatibility
 For maximum compatibility between the Python version and the RC tool, the classes for Building, Supply and emission systems each have their own component. When a new version of the building_physics.py, supply_system.py or emission_system.py is created, the code can be pasted in place of the old code in the corresponding Grasshopper user objects.
