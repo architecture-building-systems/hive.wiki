@@ -3,7 +3,7 @@
 The workflow is described in terms of the components developed for each stage.
 
 * **Set [simulation parameters](https://github.com/architecture-building-systems/hive/wiki/Simulation-Parameters)**
-* **Add [elements](https://github.com/architecture-building-systems/hive/wiki/Elements)**
+* **Add [elements](https://github.com/architecture-building-systems/hive/wiki/Elements-and-Solar-Calculations)**
 * **Build [zone](https://github.com/architecture-building-systems/hive/wiki/Zone)**
 * **Set [internal gains](https://github.com/architecture-building-systems/hive/wiki/Internal-Gains)**
 * **[Simulate](https://github.com/architecture-building-systems/hive/wiki/Simulate)**
