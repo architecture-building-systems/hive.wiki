@@ -1,1 +1,1 @@
-# [RC Simulations in Grasshopper](https://github.com/architecture-building-systems/hive/wiki/RC-Simulation-Components)
+# [GH_RC_simulator](https://github.com/architecture-building-systems/hive/wiki/GH_RC_simulator)
