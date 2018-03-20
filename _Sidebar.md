@@ -2,12 +2,12 @@
 
 # [[GH_RC_simulator]]
 
-## [[Simulation Parameters]]
+* [[Simulation Parameters]]
 
-## [[Elements & Solar Calculations]]
+* [[Elements and Solar Calculations]]
 
-## [[Internal Gains]]
+* [[Internal Gains]]
 
-## [[Zone]]
+* [[Zone]]
 
-## [[Simulate]]
+* [[Simulate]]
