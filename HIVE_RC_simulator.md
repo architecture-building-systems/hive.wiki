@@ -8,16 +8,18 @@ The workflow is described in terms of the components developed for each stage.
 * **Set [internal gains](https://github.com/architecture-building-systems/hive/wiki/Internal-Gains)**
 * **[Simulate](https://github.com/architecture-building-systems/hive/wiki/Simulate)**
 
-# To-do list
+# To-do list (in order of priority)
 
- * [x] Native irradiation calculations
  * [ ] Automate the saving procedure for grasshopper userobjects (see Ladybug_Export Ladybug component)
- * [ ] Results export component
- * [ ] Result visualisation (graphs) in Rhino
- * [ ] Better connecion to dependent repositories (RC_BuildingSimulator and ASF_Control), maybe add notifications when these repositories undergo important updates.
  * [ ] Implement self-shading for shade geometry, which outputs an incident irradiation value.
- * [ ] Develop the lighting calculations.
+ * [ ] Update radiation calculations from Joan's code
+ * [ ] Create an 'Export results' component
+ * [ ] Result visualisation (graphs) in Rhino
+ * [ ] Better link with dependent repositories (RC_BuildingSimulator and ASF_Control). Update notifications or something.
+ * [ ] Develop the lighting calculations
  * [ ] Add adaptive thermal comfort
+ * [ ] Improve system definitions (scope for semester project or thesis)
+ * ~~[x] Native irradiation calculations~~
 
 # Testing
 * Irradiation
