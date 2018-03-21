@@ -8,40 +8,32 @@ The workflow is described in terms of the components developed for each stage.
 * **Set [internal gains](https://github.com/architecture-building-systems/hive/wiki/Internal-Gains)**
 * **[Simulate](https://github.com/architecture-building-systems/hive/wiki/Simulate)**
 
-# To-do list (in order of priority)
+# Use Cases
+ 1. **Shading design for a specific window**
+Directly visualise the effect of window shading on energy demand. This would be a valuable enhancement to the exercises in Energy and Climate Systems III. 
 
- * [ ] Automate the saving procedure for grasshopper userobjects (see Ladybug_Export Ladybug component)
- * [ ] Implement self-shading for shade geometry, which outputs an incident irradiation value.
- * [ ] Update radiation calculations from Joan's code
- * [ ] Create an 'Export results' component
- * [ ] Result visualisation (graphs) in Rhino
- * [ ] Better link with dependent repositories (RC_BuildingSimulator and ASF_Control). Update notifications or something.
- * [ ] Develop the lighting calculations
- * [ ] Add adaptive thermal comfort
- * [ ] Improve system definitions (scope for semester project or thesis)
- * ~~[x] Native irradiation calculations~~
 
-# Testing
-* Irradiation
-  - [ ] _Check sun position calculations against Ladybug_
-  - [ ] _Test shadow geometry for all hours_ 
-  - [ ] _Test solar gains irradiation against ladybug_
-  - [ ] _Check if incident irradiation corresponds to zone geometry_
+# Tests
+  - [x] _Replicate Python unit tests for the single-hour model_
+Unittests do not work in Grasshopper, so a 'master' and 'slave' system was devised to run various scenarios. The values in the tests are exactly the same as in the [python-based tests](https://github.com/architecture-building-systems/RC_BuildingSimulator/blob/master/rc_simulator/tests/testRCmodel.py). Rather than fitting each test in a function, a set of dictionaries are created with test parameters and expected results. To add new tests, simply modify the dictionaries in the **test master** component.
+
+* Irradiation checks:
+  - [ ] _Sun position calculations relative to Ladybug value_
+  - [ ] _Shadow geometry for all hours_ 
+  - [ ] _Irradiation on shaded window relative to ladybug values_
+  - [ ] _incident irradiation corresponds to zone geometry_
   - [ ] _Check how solar gains are being calculated from incident irradiation_
-  - [ ] _Test polysurface window vs surface window, and multiple shading geometries_
+  - [ ] _polysurface inputs for window_
+  - [ ] _multiple shading input_ 
+  - [ ] _multiple orientations_
 
 * Internal gains
-  - [ ] _Check if Occupancy schedules and internal gains fall within a reasonable range_
+  - [ ] _Check if occupancy schedules and internal gains fall within a reasonable range_
   - [ ] _Check sensitivity of all inputs_
 
-* Check results against Python model
-  - [x] _Default building parameters should match those in Python model_ (the Grasshopper component includes the attribute g_windows.)
-  - [x] _Replicate single-hour Python unit tests on GH model_
-  - [ ] _Run simulation in Python using inputs from GH model. Assert results equal to grasshopper outputs_
-
-# Use Cases
-  - [ ] _Come up with use cases_
-  - [ ] _Implement in assignment workflows_
+* Global checks
+  - [ ] _Export inputs and results into Python and run a unit test asserting equal results._
+This requires the development of a quick results export model, which is in the to do list.
 
 # New Developer Guide
 For all future developers, here's [a handy set of tutorials to making Ladybug Components](https://www.youtube.com/playlist?list=PLkjfDmSc5Orxq-f_fbmu_HV4tE2ZPIdaC), by Mostapha Sadeghipour Roudsari. This approach is r Hive.
