@@ -1,6 +1,6 @@
 [[Home]]
 
-# [[GH_RC_simulator]]
+# [[HIVE_RC_simulator]]
 
 * [[Simulation Parameters]]
 
