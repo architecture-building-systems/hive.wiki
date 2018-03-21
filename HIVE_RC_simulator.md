@@ -10,11 +10,17 @@ The workflow is described in terms of the components developed for each stage.
 
 # Use Cases
  1. **Shading design for a specific window**
-Directly visualise the effect of window shading on energy demand. This would be a valuable enhancement to the exercises in Energy and Climate Systems III. 
+Directly visualise the effect of window shading on energy demand. Shading geometry can be rapidly optimized to minimize enregy consumption. There is a lot of potential: PV shading, dynamic shading, adding cost functions to shading elements, etc.
 
+ 2. **Overall window layout for a building**
+Calculate the ideal window/wall ratio for a building for diferent window types, by minimizing the energy demand. Explore the tradeoff between higher thermal losses and solar gains.
+
+ 3. **Model adjacent unconditioned spaces**
+The temperatures in adjacent unconditioned spaces need to be assumed or calculated to calculate the conductivity reduction factors on elements separating them from conditioned spaces. Rapidly modelling the adjacent unconditioned spaces in Grasshopper could provide more accurate estimates of boundary conditions, possibly reducing modeling error. 
 
 # Tests
   - [x] _Replicate Python unit tests for the single-hour model_
+
 Unittests do not work in Grasshopper, so a 'master' and 'slave' system was devised to run various scenarios. The values in the tests are exactly the same as in the [python-based tests](https://github.com/architecture-building-systems/RC_BuildingSimulator/blob/master/rc_simulator/tests/testRCmodel.py). Rather than fitting each test in a function, a set of dictionaries are created with test parameters and expected results. To add new tests, simply modify the dictionaries in the **test master** component.
 
 * Irradiation checks:
