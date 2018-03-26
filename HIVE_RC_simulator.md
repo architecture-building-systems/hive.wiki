@@ -2,10 +2,10 @@
 
 The workflow is described in terms of the components developed for each stage.
 
-* **Set [simulation parameters](https://github.com/architecture-building-systems/hive/wiki/Simulation-Parameters)**
-* **Add [elements](https://github.com/architecture-building-systems/hive/wiki/Elements-and-Solar-Calculations)**
-* **Build [zone](https://github.com/architecture-building-systems/hive/wiki/Zone)**
-* **Set [internal gains](https://github.com/architecture-building-systems/hive/wiki/Internal-Gains)**
+* **[Set simulation parameters](https://github.com/architecture-building-systems/hive/wiki/Simulation-Parameters)**
+* **[Add elements](https://github.com/architecture-building-systems/hive/wiki/Elements-and-Solar-Calculations)**
+* **[Build zone](https://github.com/architecture-building-systems/hive/wiki/Zone)**
+* **[Set internal gains](https://github.com/architecture-building-systems/hive/wiki/Internal-Gains)**
 * **[Simulate](https://github.com/architecture-building-systems/hive/wiki/Simulate)**
 
 # Use Cases
@@ -16,7 +16,7 @@ Directly visualise the effect of window shading on energy demand. Shading geomet
 Calculate the ideal window/wall ratio for a building for diferent window types, by minimizing the energy demand. Explore the tradeoff between higher thermal losses and solar gains.
 
  3. **Model adjacent unconditioned spaces**
-The temperatures in adjacent unconditioned spaces need to be assumed or calculated to calculate the conductivity reduction factors on elements separating them from conditioned spaces. Rapidly modelling the adjacent unconditioned spaces in Grasshopper could provide more accurate estimates of boundary conditions, possibly reducing modeling error. 
+When simulating single zone models, the temperatures in adjacent unconditioned spaces need to be assumed or calculated to calculate the conductivity reduction factors on elements separating them from conditioned spaces. Rapidly modelling the adjacent unconditioned spaces in Grasshopper could provide more accurate estimates of boundary conditions, possibly reducing modeling error. This hypothesis needs to be tested.
 
 # Tests
   - [x] _Replicate Python unit tests for the single-hour model_
