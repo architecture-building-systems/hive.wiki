@@ -18,6 +18,9 @@ Calculate the ideal window/wall ratio for a building for diferent window types, 
  3. **Model adjacent unconditioned spaces**
 When simulating single zone models, the temperatures in adjacent unconditioned spaces need to be assumed or calculated to calculate the conductivity reduction factors on elements separating them from conditioned spaces. Rapidly modelling the adjacent unconditioned spaces in Grasshopper could provide more accurate estimates of boundary conditions, possibly reducing modeling error. This hypothesis needs to be tested.
 
+ 4. **Design passive and active shading**
+Based on the Energie & Klimasysteme coursework
+
 # Tests
   - [x] _Replicate Python unit tests for the single-hour model_
 
