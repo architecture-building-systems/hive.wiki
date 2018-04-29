@@ -1,5 +1,10 @@
 # Overview
 
+An energy simulation has three main components: 
+ 1. **Element**: The parts which separate the zone from outside (eg. wall, window, roof). Internal elements are assumed to be adiabatic. Window element components calculate solar gains, which are one of the Simulation inputs.
+ 2. **Zone**: The zone being simulated. Takes any number of elements. Parameters for systems, setpoints, ventilation rates, etc. are defined by this component.
+ 3. **Simulation**: Takes all the important data streams and calculates internal temperature, heating and cooling in the zone. 
+
 The workflow is described in terms of the components developed for each stage.
 
 * **[Set simulation parameters](https://github.com/architecture-building-systems/hive/wiki/Simulation-Parameters)**
