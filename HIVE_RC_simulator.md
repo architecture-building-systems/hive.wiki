@@ -29,7 +29,7 @@ Based on the Energie & Klimasysteme coursework
 # Tests
   - [x] _Replicate Python unit tests for the single-hour model_
 
-GHPython does not seem to support unittests, so a 'master' and 'slave' system was devised to run various scenarios. The values in the tests are exactly the same as in the [python-based tests](https://github.com/architecture-building-systems/RC_BuildingSimulator/blob/master/rc_simulator/tests/testRCmodel.py). Rather than fitting each test in a function, a set of dictionaries are created with test parameters and expected results. To add new tests, simply modify the dictionaries in the **test master** component.
+GHPython does not seem to support unittests, so a master/slave system was devised to run various scenarios. The values in the tests are exactly the same as in the [python-based tests](https://github.com/architecture-building-systems/RC_BuildingSimulator/blob/master/rc_simulator/tests/testRCmodel.py). Rather than fitting each test in a function, a set of dictionaries are created with test parameters and expected results. To add new tests, simply modify the dictionaries in the **test master** component.
 
 * Irradiation checks:
   - [x] _Sun position calculations relative to Ladybug value_
