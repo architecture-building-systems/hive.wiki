@@ -46,7 +46,7 @@ GHPython does not seem to support unittests, so a master/slave system was devise
 * Global checks
   - [ ] _Export inputs and results into Python and run a unit test asserting equal results._
 
-# New Developer Guide
+# How to edit and update your own components
 For all future developers, here's [a handy set of tutorials to making Ladybug Components](https://www.youtube.com/playlist?list=PLkjfDmSc5Orxq-f_fbmu_HV4tE2ZPIdaC), by Mostapha Sadeghipour Roudsari. This approach is r Hive.
 
 # Python Compatibility
