@@ -27,14 +27,13 @@ Based on the Energie & Klimasysteme coursework
 GHPython does not seem to support unittests, so a 'master' and 'slave' system was devised to run various scenarios. The values in the tests are exactly the same as in the [python-based tests](https://github.com/architecture-building-systems/RC_BuildingSimulator/blob/master/rc_simulator/tests/testRCmodel.py). Rather than fitting each test in a function, a set of dictionaries are created with test parameters and expected results. To add new tests, simply modify the dictionaries in the **test master** component.
 
 * Irradiation checks:
-  - [ ] _Sun position calculations relative to Ladybug value_
-  - [ ] _Shadow geometry for all hours_ 
-  - [ ] _Irradiation on shaded window relative to ladybug values_
-  - [ ] _incident irradiation corresponds to zone geometry_
-  - [ ] _Check how solar gains are being calculated from incident irradiation_
-  - [ ] _polysurface inputs for window_
+  - [x] _Sun position calculations relative to Ladybug value_
+this is currently accurate to one decimal place (Based on the sunpath version in ASF_control)
+  - [ ] _Compare direct and diffuse components (separately) on different orientations between Ladybug, Hive and the radiation model in RC_BuildingSimulator_ 
+  - [ ] _Test direct and diffuse components for a shaded window against ladybug values for different orientations_
+  - [ ] _polysurface inputs for shading device_
   - [ ] _multiple shading input_ 
-  - [ ] _multiple orientations_
+  - [ ] _Automate all of the above into a one-click processs_
 
 * Internal gains
   - [ ] _Check if occupancy schedules and internal gains fall within a reasonable range_
@@ -42,7 +41,6 @@ GHPython does not seem to support unittests, so a 'master' and 'slave' system wa
 
 * Global checks
   - [ ] _Export inputs and results into Python and run a unit test asserting equal results._
-This requires the development of a quick results export model, which is in the to do list.
 
 # New Developer Guide
 For all future developers, here's [a handy set of tutorials to making Ladybug Components](https://www.youtube.com/playlist?list=PLkjfDmSc5Orxq-f_fbmu_HV4tE2ZPIdaC), by Mostapha Sadeghipour Roudsari. This approach is r Hive.
