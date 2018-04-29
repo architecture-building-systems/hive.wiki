@@ -46,8 +46,8 @@ GHPython does not seem to support unittests, so a master/slave system was devise
 * Global checks
   - [ ] _Export inputs and results into Python and run a unit test asserting equal results._
 
-# How to edit and update your own components
+# How to edit and update components
 For all future developers, here's [a handy set of tutorials to making Ladybug Components](https://www.youtube.com/playlist?list=PLkjfDmSc5Orxq-f_fbmu_HV4tE2ZPIdaC), by Mostapha Sadeghipour Roudsari. This approach is r Hive.
 
-# Python Compatibility
+# Future compatibility with the RC_BuildingSimulator repository
 For maximum compatibility between the Python version and the RC tool, the classes for Building, Supply and emission systems each have their own component. When a new version of the building_physics.py, supply_system.py or emission_system.py is created, the code can be pasted in place of the old code in the corresponding Grasshopper user objects.
