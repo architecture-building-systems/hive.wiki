@@ -34,21 +34,22 @@ GHPython does not seem to support unittests, so a master/slave system was devise
 
 ## Irradiation checks:
   - [x] _Sun position calculations relative to Ladybug value._ This is currently accurate to one decimal place (Based on the sunpath version in ASF_control)
-  - [x] _Compare direct and diffuse components (separately) on different orientations between Ladybug, Hive and the radiation model in RC_BuildingSimulator_ 
+  - [x] _Compare direct and diffuse components (separately) on different orientations between Ladybug, Hive and the radiation model in RC_BuildingSimulator_. 
+ - [ ] Test the models using [AIC](https://www.graphpad.com/guides/prism/7/curve-fitting/index.htm?reg_how_the_aicc_computations_work.htm) or [F-tests](https://www.graphpad.com/guides/prism/7/curve-fitting/index.htm?reg_howtheftestworks.htm).
 
   - [ ] _Test direct and diffuse components for a shaded window against ladybug values for different orientations_
   - [ ] _polysurface inputs for shading device_
   - [ ] _multiple shading input_ 
   - [ ] _Automate all of the above into a one-click processs_
 
-* Internal gains
+## Internal gains
   - [ ] _Check if occupancy schedules and internal gains fall within a reasonable range_
   - [ ] _Check sensitivity of all inputs_
 
-* Global checks
+## Global checks
   - [ ] _Export inputs and results into Python and run a unit test asserting equal results._
 
-# How to edit and update components
+# Editing and updating components
 For all future developers, here's [a handy set of tutorials to making Ladybug Components](https://www.youtube.com/playlist?list=PLkjfDmSc5Orxq-f_fbmu_HV4tE2ZPIdaC), by Mostapha Sadeghipour Roudsari. This approach is r Hive.
 
 # Future compatibility with the RC_BuildingSimulator repository
