@@ -33,19 +33,19 @@ Based on the Energie & Klimasysteme coursework
 GHPython does not seem to support unittests, so a master/slave system was devised to run various scenarios. The values in the tests are exactly the same as in the [python-based tests](https://github.com/architecture-building-systems/RC_BuildingSimulator/blob/master/rc_simulator/tests/testRCmodel.py). Rather than fitting each test in a function, a set of dictionaries are created with test parameters and expected results. To add new tests, simply modify the dictionaries in the **test master** component.
 
 ## Irradiation checks:
-  - [x] _Sun position calculations relative to Ladybug value._ This is currently accurate to one decimal place (Based on the sunpath version in ASF_control)
+ - [x] _Sun position calculations relative to Ladybug value._ This is currently accurate to one decimal place (Based on the sunpath version in ASF_control)
 
-  - [x] _Compare direct and diffuse components (separately) on different orientations between Ladybug, Hive and the radiation model in RC_BuildingSimulator_. 
+  * [x] _Compare direct and diffuse components (separately) on different orientations between Ladybug, Hive and the radiation model in RC_BuildingSimulator_. 
 
-[ ] _Repeat the above for three values of window tilt_
-[ ] _Test shading geometry_
-[ ] _Test shading geometry with window tilt_
+ - [ ] _Repeat the above for three values of window tilt_
+ - [ ] _Test shading geometry_
+ - [ ] _Test shading geometry with window tilt_
 
-  - [ ] Compare the Perez and simple diffuse irradiation models using [AIC](https://www.graphpad.com/guides/prism/7/curve-fitting/index.htm?reg_how_the_aicc_computations_work.htm) or [F-tests](https://www.graphpad.com/guides/prism/7/curve-fitting/index.htm?reg_howtheftestworks.htm).
+ - [ ] Compare the Perez and simple diffuse irradiation models using [AIC](https://www.graphpad.com/guides/prism/7/curve-fitting/index.htm?reg_how_the_aicc_computations_work.htm) or [F-tests](https://www.graphpad.com/guides/prism/7/curve-fitting/index.htm?reg_howtheftestworks.htm).
 
-  - [ ] _polysurface inputs for shading device_
-  - [ ] _multiple shading input_ 
-  - [ ] _Automate all of the above into a one-click processs_
+ - [ ] _polysurface inputs for shading device_
+ - [ ] _multiple shading input_ 
+ - [ ] _Automate all of the above into a one-click processs_
 
 ## Internal gains
   - [ ] _Check if occupancy schedules and internal gains fall within a reasonable range_
