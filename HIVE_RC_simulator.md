@@ -37,8 +37,8 @@ GHPython does not seem to support unittests, so a master/slave system was devise
 
   * [x] _Compare direct and diffuse components (separately) on **different orientations** between Ladybug, Hive and the radiation model in RC_BuildingSimulator_. 
 
- - [ ] _Compare direct and diffuse components (separately) on **different window tilts** between Ladybug, Hive and the radiation model in RC_BuildingSimulator_. 
- - [ ] _Test shading geometry_
+ - [x] _Compare direct and diffuse components (separately) on **different window tilts** between Ladybug, Hive and the radiation model in RC_BuildingSimulator_. 
+ - [x] _Test shading geometry_
  - [ ] _Test shading geometry with window tilt_
 
  - [ ] Compare the Perez and simple diffuse irradiation models using [AIC](https://www.graphpad.com/guides/prism/7/curve-fitting/index.htm?reg_how_the_aicc_computations_work.htm) or [F-tests](https://www.graphpad.com/guides/prism/7/curve-fitting/index.htm?reg_howtheftestworks.htm).
