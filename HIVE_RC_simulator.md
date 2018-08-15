@@ -43,9 +43,9 @@ GHPython does not seem to support unittests, so a master/slave system was devise
 
  - [ ] Compare the Perez and simple diffuse irradiation models using [AIC](https://www.graphpad.com/guides/prism/7/curve-fitting/index.htm?reg_how_the_aicc_computations_work.htm) or [F-tests](https://www.graphpad.com/guides/prism/7/curve-fitting/index.htm?reg_howtheftestworks.htm).
 
- - [ ] _polysurface inputs for shading device_
- - [ ] _multiple shading input_ 
- - [ ] _Automate all of the above into a one-click processs_
+ - [x] _polysurface inputs for shading device_
+ - [x] _multiple shading input_ 
+ - [ ] _Automate all tests into a one-click processs_
 
 ## Internal gains
   - [ ] _Check if occupancy schedules and internal gains fall within a reasonable range_
@@ -53,7 +53,7 @@ GHPython does not seem to support unittests, so a master/slave system was devise
 
 ## Global checks
   - [ ] _Conduct speed tests to find bottlenecks_
-  - [ ] _Export inputs and results into Python and run a unit test asserting equal results._
+  - [x] _Export inputs and results into Python and run a unit test asserting equal results._
   - [ ] _Run the RC model through Besttest_
 
 # Editing and updating components
