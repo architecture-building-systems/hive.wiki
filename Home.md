@@ -1,16 +1,15 @@
-## Installation instructions
+Welcome to the hive wiki. Here is a list of topics to get you started:
 
-- [[Installation on Windows]]
-- [[Installation on Mac OS]]
+- [Installation](Installation.md)
 
-## Getting started with Hive
+- Getting started with Hive
 
-## feature description
+- Feature description
 
-## tutorials
+- Tutorials
 
-## Developer documentation
+- Developer documentation
 
-## Legacy pages
-
-- [Hive_RC_simulator](https://github.com/architecture-building-systems/hive/wiki/Hive_RC_simulator)
+- Legacy pages
+  
+  - [Hive_RC_simulator](https://github.com/architecture-building-systems/hive/wiki/Hive_RC_simulator)
