@@ -6,7 +6,7 @@ Welcome to the hive wiki. Here is a list of topics to get you started:
 
 - Feature description
 
-- Tutorials
+- [Tutorials](Tutorials)
 
 - Developer documentation
 
