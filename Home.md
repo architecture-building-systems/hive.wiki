@@ -1,6 +1,6 @@
 Welcome to the hive wiki. Here is a list of topics to get you started:
 
-- [Installation](Installation.md)
+- [Installation](Installation)
 
 - Getting started with Hive
 
