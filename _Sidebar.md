@@ -2,4 +2,6 @@
 
 [[Installation]]
 
+[[Feature description]]
+
 [[Tutorials]]
