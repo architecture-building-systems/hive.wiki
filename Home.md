@@ -4,11 +4,11 @@ Welcome to the hive wiki. Here is a list of topics to get you started:
 
 - Getting started with Hive
 
-- [Feature description](Feature Description)
+- [[Feature description]]
 
 - [Tutorials](Tutorials)
 
-- [Developer documentation](Developer documentation)
+- [[Developer documentation]]
 
 - Legacy pages
   
