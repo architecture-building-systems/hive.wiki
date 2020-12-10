@@ -9,7 +9,7 @@ Subcategory: Misc
 
 Reading .epw weather files, given a local path
 
-![EPW reader](images/feature-description/EPW_reader.png)
+![EPW reader](images/feature-description/EPW-reader.png)
 
 ## Location
 
