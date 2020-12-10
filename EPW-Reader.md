@@ -14,11 +14,26 @@ Reading .epw weather files, given a local path
 
 ## Outputs
 
-| Name | ID  | Description | Type |
-| ---- | --- | ----------- | ---- |
-|      |     |             |      |
-|      |     |             |      |
-|      |     |             |      |
+| Name                      | ID             | Description                                                                                                  | Type    |
+| ------------------------- | -------------- | ------------------------------------------------------------------------------------------------------------ | ------- |
+| Latitude                  | Latitude       | Latitude in deg                                                                                              | float   |
+| Longitude                 | Longitude      | Longitude in deg                                                                                             | float   |
+| City, Country             | City-Country   | City and Country                                                                                             | string  |
+| GHI                       | GHI            | Global Horizontal Irradiance, in Wh/m2.                                                                      | float   |
+| DNI                       | DNI            | Direct Normal Irradiance, in Wh/m2.                                                                          | float   |
+| DHI                       | DHI            | Diffuse Horizontal Irradiance, in Wh/m2.                                                                     | float   |
+| DryBulb                   | DryBulb        | Dry Bulb Temperature, in °C.                                                                                 | float   |
+| DewPoint                  | DewPoint       | Dew Point Temperature, in °C.                                                                                | float   |
+| RH                        | RH             | Relative Humidity, in %.                                                                                     | float   |
+| GHIMonthly                | GHIMonthly     | Global Horizontal Irradiance (monthly total), in kWh/m2.                                                     | float   |
+| DryBulbMonthly            | DryBulbMonthly | Dry Bulb Temperature (monthly average), in °C.                                                               | float   |
+| RHMonthly                 | RHMonthly      | Relative Humidity (monthly average), in %.                                                                   | float   |
+| AmbientTemperatureCarrier | AmbTempCarrier | Hive.IO.EnergySystems.Air containing time resolved (hourly, i.e. 8760 entries) ambient temperature in deg C. | generic |
+| Timezone                  | Timezone       | Timezone of the location                                                                                     | integer |
+
+## Example
+
+TODO: find this component in an example file / create an example file
 
 ## See also
 
@@ -30,21 +45,4 @@ Reading .epw weather files, given a local path
 
 - Source: `src/Hive.Core/epw_reader/epw_reader.py`
 
-- 
 
-- list of parameters with description
-
-- Images:
-  
-  - Icon
-  - Component in different views (I think in Grasshopper you can switch around some stuff that alters how components are displayed?)
-
-- Explanation of use
-
-- Main equation if applicable
-
-- similar components and differences
-
-- collaborating components (e.g., which components to connect this to, how they interact)
-
-- link to an example gh file containing this component
