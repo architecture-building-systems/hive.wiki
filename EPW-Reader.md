@@ -1,11 +1,9 @@
-----
-
+---
 Name: EPW reader
 Abbreviation: EpwReader
 Category: [hive]
 Subcategory: Misc
-
-----
+---
 
 Reading .epw weather files, given a local path
 
