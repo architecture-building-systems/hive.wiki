@@ -84,7 +84,7 @@ Hive consists of the following components, sorted into tabs:
 
 ## Misc
 
-- EPW Reader
+- [[EPW Reader]]
 
 ## Solar
 
