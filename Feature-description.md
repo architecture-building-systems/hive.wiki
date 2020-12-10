@@ -2,7 +2,7 @@ Hive consists of the following components, sorted into tabs:
 
 ## Demand
 
-- [[Building Demand SIA 380|feature-description/Building_Demand_SIA_380.md]]
+- [Building Demand SIA 380](feature-description/Building_Demand_SIA_380)
 
 - Adaptive Comfort
 
