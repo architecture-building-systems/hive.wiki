@@ -1,4 +1,14 @@
-- The component name, nickname
+- Name: EPW reader
+- Abbreviation: EpwReader
+- Description: Reading .epw weather files, given a local path
+- Category: \[hive]
+- Subcategory: Misc
+
+## Location
+- Hive.Core.epw_reader.ghpy
+- 
+
+## Parameters
 - list of parameters with description
 - Images:
   - Icon
