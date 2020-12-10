@@ -1,22 +1,28 @@
----
-
-Name: EPW reader
-Abbreviation: EpwReader
-Category: [hive]
-Subcategory: Misc
-
----
+![icon](images/feature-description/epw_reader.png)
 
 Reading .epw weather files, given a local path
 
-![EPW reader](images/feature-description/EPW-reader.png)
+| Name       | ID        | Category | Subcategory |
+| ---------- | --------- | -------- | ----------- |
+| EPW reader | EpwReader | [hive]   | Misc        |
 
-## Location
+## Inputs
 
-- Hive.Core.epw_reader.ghpy
-- 
+| Name | ID   | Description          | Type   |
+| ---- | ---- | -------------------- | ------ |
+| Path | Path | Path of the epw file | String |
 
-## Parameters
+## Outputs
+
+| Name | ID  | Description | Type |
+| ---- | --- | ----------- | ---- |
+|      |     |             |      |
+|      |     |             |      |
+|      |     |             |      |
+
+## Implementation
+
+
 
 - list of parameters with description
 - Images:
