@@ -20,7 +20,7 @@ Reading .epw weather files, given a local path
 |      |     |             |      |
 |      |     |             |      |
 
-## ## See also
+## See also
 
 - [[Input Environment Hive]]
 
