@@ -1,6 +1,6 @@
-| Icon | Name                  | ID             | Category | Subcategory |
-| ---- | --------------------- | -------------- | -------- | ----------- |
-| blah | SIA 2024 Room Creator | Sia2024Creator | [hive]   | Demand      |
+| Icon                                                         | Name                  | ID             | Category | Subcategory |
+| ------------------------------------------------------------ | --------------------- | -------------- | -------- | ----------- |
+| ![icon](images\feature-description\sia2024_room_creator.png) | SIA 2024 Room Creator | Sia2024Creator | [hive]   | Demand      |
 
 
 ## Description

@@ -1,6 +1,6 @@
-| Icon | Name                    | ID     | Category | Subcategory |
-| ---- | ----------------------- | ------ | -------- | ----------- |
-| blah | Building demand SIA 380 | Sia380 | [hive]   | Demand      |
+| Icon                                           | Name                    | ID     | Category | Subcategory |
+| ---------------------------------------------- | ----------------------- | ------ | -------- | ----------- |
+| ![icon](images\feature-description\sia380.png) | Building demand SIA 380 | Sia380 | [hive]   | Demand      |
 
 ## Description
 

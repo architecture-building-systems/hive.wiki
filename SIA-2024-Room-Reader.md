@@ -1,6 +1,6 @@
-| Icon | Name                 | ID            | Category | Subcategory |
-| ---- | -------------------- | ------------- | -------- | ----------- |
-| blah | SIA 2024 Room Reader | Sia2024Reader | [hive]   | Demand      |
+| Icon                                                        | Name                 | ID            | Category | Subcategory |
+| ----------------------------------------------------------- | -------------------- | ------------- | -------- | ----------- |
+| ![icon](images\feature-description\sia2024_room_reader.png) | SIA 2024 Room Reader | Sia2024Reader | [hive]   | Demand      |
 
 
 ## Description

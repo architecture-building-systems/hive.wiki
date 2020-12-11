@@ -24,7 +24,8 @@ def write_component(component, badger_folder, assembly):
     with open(wiki_file, "w") as wiki_fp:
         wiki_fp.write(create_md_table(
             [["Icon", "Name", "ID", "Category", "Subcategory"],
-            ["blah", component_name, component["abbreviation"], component["category"], component["subcategory"]]]))
+            [create_icon(badger_folder, component["icon"]), component_name, component["abbreviation"], 
+             component["category"], component["subcategory"]]]))
         wiki_fp.write(create_header("Description"))
         wiki_fp.write(create_paragraph(component["description"]))
         
@@ -83,6 +84,17 @@ def create_paragraph(s):
 
 def create_list(*items):
     return "\n" + "\n".join("- " + i for i in items) + "\n"
+
+def create_icon(badger_folder, icon):
+    this_folder = os.path.dirname(__file__)
+    icon_path = os.path.join(badger_folder, icon)
+    wiki_icon_path = os.path.join("images", "feature-description", icon)
+    wiki_abs_icon_path = os.path.join(this_folder, wiki_icon_path)
+    
+    if not os.path.exists(wiki_abs_icon_path):
+        import shutil
+        shutil.copyfile(icon_path, wiki_abs_icon_path)
+    return "![icon]({wiki_icon_path})".format(wiki_icon_path=wiki_icon_path)
 
 def pad(s, width, padwith=" "):
     assert len(s) <= width
