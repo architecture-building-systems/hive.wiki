@@ -44,5 +44,3 @@ TODO: find this component in an example file / create an example file
 - Assembly: `Hive.Core.epw_reader.ghpy`
 
 - Source: `src/Hive.Core/epw_reader/epw_reader.py`
-
-
