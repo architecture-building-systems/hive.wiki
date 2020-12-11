@@ -3,6 +3,7 @@ hbwiki - create wiki pages for each of the components inside a honey-badger BADG
 """
 import os
 import json
+from io import open
 
 
 def main(badgerfile):
@@ -21,7 +22,7 @@ def write_component(component, badger_folder, assembly):
     wiki_file = os.path.join(this_folder, component_name.replace(" ", "-") + ".md")    
     
     print("writing component: {component} --> {wiki_file}".format(component=component_name, wiki_file=wiki_file))
-    with open(wiki_file, "w") as wiki_fp:
+    with open(wiki_file, "w", encoding="utf-8") as wiki_fp:
         wiki_fp.write(create_md_table(
             [["Icon", "Name", "ID", "Category", "Subcategory"],
             [create_icon(badger_folder, component["icon"]), component_name, component["abbreviation"], 
@@ -74,13 +75,13 @@ def create_md_table(data):
         ("| " + " | ".join(pad(row[c], colwidths[c]) for c in range(len(colwidths))) + " |")
         for row in data[1:]
     ]
-    return "\n".join([header, sep, "\n".join(rows), "\n"]).encode("utf-8")
+    return "\n".join([header, sep, "\n".join(rows), "\n"])
 
 def create_header(s, depth="##"):
-    return "\n{depth} {s}\n".format(s=s, depth=depth).encode("utf-8")
+    return "\n{depth} {s}\n".format(s=s, depth=depth)
 
 def create_paragraph(s):
-    return "\n{s}\n".format(s=s).encode("utf-8")
+    return "\n{s}\n".format(s=s)
 
 def create_list(*items):
     return "\n" + "\n".join("- " + i for i in items) + "\n"
@@ -98,7 +99,7 @@ def create_icon(badger_folder, icon):
 
 def pad(s, width, padwith=" "):
     assert len(s) <= width
-    return s.encode("utf-8") + padwith * (width - len(s))
+    return s + padwith * (width - len(s))
 
 def find_source(badger_folder, main_function):
     """

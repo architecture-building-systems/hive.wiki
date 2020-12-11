@@ -11,9 +11,9 @@ Creates a SIA 2024 room Json
 | Name                                        | ID                    | Description                                                                                     | Type    |
 | ------------------------------------------- | --------------------- | ----------------------------------------------------------------------------------------------- | ------- |
 | Description                                 | Description           | Sia 2024 Room name. Must follow hive sia 2024 naming convention                                 | string  |
-| Time constant                               | ÃÂ [h]                | 'Zeitkonstante', time constant in hours, descriping thermal latency of the room [h]             | integer |
-| Cooling setpoint                            | ÃÂ¸_i cooling [ÃÂ°C]    | Raumlufttemperatur Auslegung Kuehlung (Sommer) - cooling setpoint in summer [ÃÂ°C]               | float   |
-| Heating setpoint                            | ÃÂ¸_i heating [ÃÂ°C]    | Raumlufttemperatur Auslegung Heizen (Winter) - heating setpoint in winter [ÃÂ°C]                 | float   |
+| Time constant                               | Ï„ [h]                | 'Zeitkonstante', time constant in hours, descriping thermal latency of the room [h]             | integer |
+| Cooling setpoint                            | Î¸_i cooling [Â°C]    | Raumlufttemperatur Auslegung Kuehlung (Sommer) - cooling setpoint in summer [Â°C]               | float   |
+| Heating setpoint                            | Î¸_i heating [Â°C]    | Raumlufttemperatur Auslegung Heizen (Winter) - heating setpoint in winter [Â°C]                 | float   |
 | Floor area                                  | FloorArea             | Nettogeschossflaeche - floor area [m^2]                                                         | float   |
 | Envelope area                               | EnvelopeArea          | Thermische Gebaeudehuellflaeche - envelope surface area [m^2]                                   | float   |
 | Glazing ratio                               | GlazingRatio          | Glasanteil - glazing ratio [0, 1]                                                               | float   |
@@ -21,15 +21,15 @@ Creates a SIA 2024 room Json
 | U value transparent                         | U_w [W/(m^2K)]        | 'U-Wert Fenster' - U-value of transparent surfaces [W/(m^2K)]                                   | float   |
 | g value                                     | g [-]                 | 'Gesamtenergiedurchlassgrad Verglasung' - g-value of windows [0, 1]                             | float   |
 | Windows frame reduction factor              | windowsFrameReduction | 'Abminderungsfaktor fuer Fensterrahmen' - window frames reduction factor                        | float   |
-| Volumetric air flow rate                    | VÌ_e [m3/h]           | Aussenluft-Volumenstrom [m^3/h] - exterior volumetric air flow rate                             | float   |
-| Infiltration                                | VÃÂ_inf [m^3/h]       | Aussenluft-Volumenstrom durch Infiltration [m^3/h] - volume air flow rate through infiltration  | float   |
-| Heat recovery                               | ÃÂ·_rec [-]            | Nutzungsgrad der WÃÂ¤rmerÃÂ¼ckgewinnung [-] - heat recovery                                       | float   |
-| Occupation internal heat gains              | ÃÂ_P [W]              | WÃÂ¤rmeabgabe Personen [W] - internal heat gains from occupation                                 | float   |
-| Lighting internal heat gains                | ÃÂ_L [W]              | WÃÂ¤rmeabgabe Beleuchtung [W] - internal heat gains from lighting                                | float   |
-| Equipment internal heat gains               | ÃÂ_G [W]              | WÃÂ¤rmeabgabe GerÃÂ¤te [W] - internal heat gains from equipment                                   | float   |
+| Volumetric air flow rate                    | V̇_e [m3/h]           | Aussenluft-Volumenstrom [m^3/h] - exterior volumetric air flow rate                             | float   |
+| Infiltration                                | VÌ‡_inf [m^3/h]       | Aussenluft-Volumenstrom durch Infiltration [m^3/h] - volume air flow rate through infiltration  | float   |
+| Heat recovery                               | Î·_rec [-]            | Nutzungsgrad der WÃ¤rmerÃ¼ckgewinnung [-] - heat recovery                                       | float   |
+| Occupation internal heat gains              | Ï†_P [W]              | WÃ¤rmeabgabe Personen [W] - internal heat gains from occupation                                 | float   |
+| Lighting internal heat gains                | Ï†_L [W]              | WÃ¤rmeabgabe Beleuchtung [W] - internal heat gains from lighting                                | float   |
+| Equipment internal heat gains               | Ï†_G [W]              | WÃ¤rmeabgabe GerÃ¤te [W] - internal heat gains from equipment                                   | float   |
 | Occupation load hours                       | t_P [h]               | Vollaststunden Personen [h] - occupation load hours                                             | float   |
 | Lighting load hours                         | t_L [h]               | Vollaststunden Beleuchtung [h] - lighting load hours                                            | float   |
-| Equipment load hours                        | t_A [h]               | Vollaststunden GerÃÂ¤te [h] - equipment load hours                                               | float   |
+| Equipment load hours                        | t_A [h]               | Vollaststunden GerÃ¤te [h] - equipment load hours                                               | float   |
 | Opaque construction cost                    | OpaqueCost            | 'Kosten opake Bauteile' - cost of opaque construction [CHF/m^2]                                 | float   |
 | Transparent construction cost               | TransparentCost       | 'Kosten transparente Bauteile' - cost of transparent construction [CHF/m^2]                     | float   |
 | Opaque construction embodied emissions      | OpaqueEmissions       | 'Emissionen opake Bauteile' - embodied emissions of opaque construction [kgCO2/m^2]             | float   |
