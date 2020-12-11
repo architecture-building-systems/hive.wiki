@@ -1,6 +1,6 @@
 | Icon                                                     | Name             | ID              | Category | Subcategory |
 | -------------------------------------------------------- | ---------------- | --------------- | -------- | ----------- |
-| ![icon](images\feature-description\adaptive_comfort.png) | Adaptive Comfort | AdaptiveComfort | [hive]   | Demand      |
+| ![icon](images/feature-description/adaptive_comfort.png) | Adaptive Comfort | AdaptiveComfort | [hive]   | Demand      |
 
 
 ## Description

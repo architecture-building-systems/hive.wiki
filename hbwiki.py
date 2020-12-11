@@ -88,7 +88,7 @@ def create_list(*items):
 def create_icon(badger_folder, icon):
     this_folder = os.path.dirname(__file__)
     icon_path = os.path.join(badger_folder, icon)
-    wiki_icon_path = os.path.join("images", "feature-description", icon)
+    wiki_icon_path = "/".join(["images", "feature-description", icon])
     wiki_abs_icon_path = os.path.join(this_folder, wiki_icon_path)
     
     if not os.path.exists(wiki_abs_icon_path):
