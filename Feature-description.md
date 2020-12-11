@@ -3,17 +3,11 @@ Hive consists of the following components, sorted into tabs:
 ## Demand
 
 - [[Building Demand SIA 380]]
-
-- Adaptive Comfort
-
-- SIA 2024 Room Creator
-
-- SIA 2024 Room Reader
-
+- [[Adaptive Comfort]]
+- [[SIA 2024 Room Creator]]
+- [[SIA 2024 Room Reader]]
 - SIA 2024 Existing Rooms
-
 - SIA 2024 Standard Rooms
-
 - SIA 2024 Ideal Rooms
 
 ## Energy Systems
