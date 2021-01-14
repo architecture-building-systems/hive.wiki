@@ -25,11 +25,11 @@ Calculates total photovoltaic electricity generation using simplified a equation
 
 ## Example
 
-TODO: find this component in an example file / create an example file
+- TODO: find this component in an example file / create an example file (Grasshopper file).
 
 ## See also
 
-- TODO: link to similar / collaborating components
+- TODO: link to similar / collaborating components.
 
 ## Developer info
 
