@@ -7,6 +7,8 @@
 
 Calculates the time resolved heating energy generation from a solar thermal collector in [kWh]. Also outputs its time resolved efficiency.
 
+TODO: Check w/ Christoph if there is an equation from EuKS1 or EuKS2.
+
 ## Inputs
 | Name     | ID       | Description                                                            | Type  |
 | -------- | -------- | ---------------------------------------------------------------------- | ----- |
