@@ -30,7 +30,7 @@ TODO: FIND OUT HOW TO UPLOAD FILES ON GITHUB WIKI
 
 ## See also
 
-- Find similar workflows using Honeybee, which integrate photovoltaics into an energy simulation. Link: http://hydrashare.github.io/hydra/viewer?owner=chriswmackey&fork=hydra_2&id=Energy_Simulation_With_Photovoltaics&slide=0&scale=1&offset=0,0
+- Find more detailed workflows using Honeybee, which integrate photovoltaics into an energy simulation. Link: http://hydrashare.github.io/hydra/viewer?owner=chriswmackey&fork=hydra_2&id=Energy_Simulation_With_Photovoltaics&slide=0&scale=1&offset=0,0
 
 ## Developer info
 
