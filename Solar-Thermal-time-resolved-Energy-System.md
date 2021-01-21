@@ -12,8 +12,8 @@ Calculates the time resolved heating energy generation from a solar thermal coll
 | -------- | -------- | ---------------------------------------------------------------------- | ----- |
 | T_in     | T_in     | Inlet temperature into the Solar Thermal Collector [Â°C], time series. | float |
 | T_amb    | T_amb    | Ambient air temperature at the collector [Â°C], time series.           | float |
-| OpticEff | OpticEff | Optical efficeincy [-]                                                 | float |
-| HeatLoss | HeatLoss | Heat loss coefficient [W/m2K]                                          | float |
+| OpticEff | OpticEff | Optical efficeincy [-]. TODO: ADD DEFAULT VALUES                       | float |
+| HeatLoss | HeatLoss | Heat loss coefficient [W/m2K]. TODO: ADD DEFAULT VALUES                                          | float |
 | Irrad    | Irrad    | Irradiance on collector [W/m2], time series                            | float |
 | Area     | Area     | Surface area of the collector [m2]                                     | float |
 
