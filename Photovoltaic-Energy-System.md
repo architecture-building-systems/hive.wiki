@@ -25,7 +25,8 @@ Calculates total photovoltaic electricity generation using simplified a equation
 
 ## Example
 
-- TODO: find this component in an example file / create an example file (Grasshopper file).
+- Example 01: Practice using the Energy Conversion Form with different photovoltaic (PV) Surfaces.
+- Example 02: Run a monthly energy simulation, using photovoltaics (PV) as the energy supply system.
 
 ## See also
 
