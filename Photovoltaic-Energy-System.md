@@ -29,7 +29,7 @@ Calculates total photovoltaic electricity generation using simplified a equation
 
 ## See also
 
-- Find to similar workflows using Honeybee, which integrate photovoltaics into an energy simulation. Link: http://hydrashare.github.io/hydra/viewer?owner=chriswmackey&fork=hydra_2&id=Energy_Simulation_With_Photovoltaics&slide=0&scale=1&offset=0,0
+- Find similar workflows using Honeybee, which integrate photovoltaics into an energy simulation. Link: http://hydrashare.github.io/hydra/viewer?owner=chriswmackey&fork=hydra_2&id=Energy_Simulation_With_Photovoltaics&slide=0&scale=1&offset=0,0
 
 ## Developer info
 
