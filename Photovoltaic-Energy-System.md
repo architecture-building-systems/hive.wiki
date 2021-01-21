@@ -29,7 +29,7 @@ TODO: FIND OUT HOW TO UPLOAD FILES ON GITHUB WIKI
 - Example 02: Run a monthly energy simulation, using photovoltaics (PV) as the energy supply system.
 
 ## See also
-
+TODO: MOVE TO THE MONTHLY SIMULATION PART
 - Find more detailed workflows using Honeybee, which integrate photovoltaics into an energy simulation. Link: http://hydrashare.github.io/hydra/viewer?owner=chriswmackey&fork=hydra_2&id=Energy_Simulation_With_Photovoltaics&slide=0&scale=1&offset=0,0
 
 ## Developer info
