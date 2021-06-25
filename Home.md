@@ -8,6 +8,8 @@ Welcome to the hive wiki. Here is a list of topics to get you started:
 
 - [[Tutorials]]
 
+- [[Troubleshooting]]
+
 - [[Developer documentation]]
 
 - Legacy pages
