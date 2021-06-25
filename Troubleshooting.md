@@ -7,7 +7,7 @@ If it still does not work, please contact us via e-mail (waibel@arch.ethz.ch).
 
 ## General Usage
 
-### Grasshopper SDK version warning
+### Grasshopper SDK version / compatibility warning
 
 #### Issue
 
@@ -38,6 +38,8 @@ When opening the building input form (hizard), the grasshopper script will re-ru
 
 - Unfortunately no real solution at the moment, we are working on it!
 - Workaround is to disable the HiveInputs component for now and only enable it when you want to simulate.
+
+![](images/troubleshooting/resimulate-disable-hiveinputs.png)
 
 ## Found a bug?
 
