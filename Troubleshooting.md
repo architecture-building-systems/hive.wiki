@@ -18,11 +18,11 @@ You may get an warning such as "GH library components were developed against a n
 - Upgrade Rhino 6 to the latest version (6.34 as of writing) as hive will be compiled against this version of the grasshopper SDK.
 - Use Rhino 7
 
-### Skydome for solar calculations
+### Shading mask dome for solar calculations is all obstructed
 
 #### Issue
 
-The dome used for rapid solar calculations may appear all obstructed even though that is obviously not the case.
+The dome used for rapid solar calculations may appear all obstructed even though that is obviously not the case in the model.
 
 #### Solution
 
