@@ -1,23 +1,21 @@
-| Icon                                                               | Name                                      | ID                       | Category | Subcategory |
-| ------------------------------------------------------------------ | ----------------------------------------- | ------------------------ | -------- | ----------- |
-| ![icon](images/feature-description/solar_thermal_timeresolved.png) | Solar Thermal time resolved Energy System | SolarThermalTimeResolved | [hive]   | Solar       |
+| Icon                                                                 | Name                                      | ID                       | Category | Subcategory |
+| -------------------------------------------------------------------- | ----------------------------------------- | ------------------------ | -------- | ----------- |
+| ![icon](images/feature-description/solar_Solarthermaltimeresult.png) | Solar Thermal time resolved Energy System | SolarThermalTimeResolved | [hive]   | Solar       |
 
 
 ## Description
 
 Calculates the time resolved heating energy generation from a solar thermal collector in [kWh]. Also outputs its time resolved efficiency.
 
-TODO: Check w/ Christoph if there is an equation from EuKS1 or EuKS2.
-
 ## Inputs
-| Name     | ID       | Description                                                            | Type  |
-| -------- | -------- | ---------------------------------------------------------------------- | ----- |
-| T_in     | T_in     | Inlet temperature into the Solar Thermal Collector [Â°C], time series. | float |
-| T_amb    | T_amb    | Ambient air temperature at the collector [Â°C], time series.           | float |
-| OpticEff | OpticEff | Optical efficeincy [-]. TODO: ADD DEFAULT VALUES                       | float |
-| HeatLoss | HeatLoss | Heat loss coefficient [W/m2K]. TODO: ADD DEFAULT VALUES                                          | float |
-| Irrad    | Irrad    | Irradiance on collector [W/m2], time series                            | float |
-| Area     | Area     | Surface area of the collector [m2]                                     | float |
+| Name     | ID       | Description                                                           | Type  |
+| -------- | -------- | --------------------------------------------------------------------- | ----- |
+| T_in     | T_in     | Inlet temperature into the Solar Thermal Collector [°C], time series. | float |
+| T_amb    | T_amb    | Ambient air temperature at the collector [°C], time series.           | float |
+| OpticEff | OpticEff | Optical efficeincy [-]                                                | float |
+| HeatLoss | HeatLoss | Heat loss coefficient [W/m2K]                                         | float |
+| Irrad    | Irrad    | Irradiance on collector [W/m2], time series                           | float |
+| Area     | Area     | Surface area of the collector [m2]                                    | float |
 
 
 ## Outputs

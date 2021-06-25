@@ -1,6 +1,6 @@
-| Icon                                            | Name                  | ID            | Category | Subcategory    |
-| ----------------------------------------------- | --------------------- | ------------- | -------- | -------------- |
-| ![icon](images/feature-description/chiller.png) | Chiller Energy System | ChillerSimple | [hive]   | Energy Systems |
+| Icon                                                          | Name                  | ID            | Category | Subcategory    |
+| ------------------------------------------------------------- | --------------------- | ------------- | -------- | -------------- |
+| ![icon](images/feature-description/energysystems_chiller.png) | Chiller Energy System | ChillerSimple | [hive]   | Energy Systems |
 
 
 ## Description

@@ -1,6 +1,6 @@
-| Icon                                        | Name                                  | ID        | Category | Subcategory    |
-| ------------------------------------------- | ------------------------------------- | --------- | -------- | -------------- |
-| ![icon](images/feature-description/chp.png) | Combined Heat and Power Energy System | ChpSimple | [hive]   | Energy Systems |
+| Icon                                                           | Name                                  | ID        | Category | Subcategory    |
+| -------------------------------------------------------------- | ------------------------------------- | --------- | -------- | -------------- |
+| ![icon](images/feature-description/energysystems_combined.png) | Combined Heat and Power Energy System | ChpSimple | [hive]   | Energy Systems |
 
 
 ## Description

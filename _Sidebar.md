@@ -2,6 +2,10 @@
 
 [[Installation]]
 
+[[Getting Started]]
+
 [[Feature description]]
 
 [[Tutorials]]
+
+[[Troubleshooting]]

@@ -1,6 +1,6 @@
-| Icon                                                        | Name                           | ID         | Category | Subcategory |
-| ----------------------------------------------------------- | ------------------------------ | ---------- | -------- | ----------- |
-| ![icon](images/feature-description/sum_over_timeperiod.png) | Summarize PV electricity yield | SumPvYield | [hive]   | Solar       |
+| Icon                                                      | Name                           | ID         | Category | Subcategory |
+| --------------------------------------------------------- | ------------------------------ | ---------- | -------- | ----------- |
+| ![icon](images/feature-description/solar_SummPVyield.png) | Summarize PV electricity yield | SumPvYield | [hive]   | Solar       |
 
 
 ## Description

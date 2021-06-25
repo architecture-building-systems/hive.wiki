@@ -1,6 +1,6 @@
-| Icon                                                      | Name                           | ID                     | Category | Subcategory |
-| --------------------------------------------------------- | ------------------------------ | ---------------------- | -------- | ----------- |
-| ![icon](images/feature-description/performance_ratio.png) | Solar Performance Ratio Reader | PerformanceRatioReader | [hive]   | Solar       |
+| Icon                                                           | Name                           | ID                     | Category | Subcategory |
+| -------------------------------------------------------------- | ------------------------------ | ---------------------- | -------- | ----------- |
+| ![icon](images/feature-description/solar_PerformanceRatio.png) | Solar Performance Ratio Reader | PerformanceRatioReader | [hive]   | Solar       |
 
 
 ## Description

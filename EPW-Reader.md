@@ -1,19 +1,19 @@
 | Icon                                               | Name       | ID        | Category | Subcategory |
-|:-------------------------------------------------- | ---------- | --------- | -------- | ----------- |
+| -------------------------------------------------- | ---------- | --------- | -------- | ----------- |
 | ![icon](images/feature-description/epw_reader.png) | EPW reader | EpwReader | [hive]   | Misc        |
+
 
 ## Description
 
 Reading .epw weather files, given a local path
 
 ## Inputs
-
 | Name | ID   | Description          | Type   |
 | ---- | ---- | -------------------- | ------ |
-| Path | Path | Path of the epw file | String |
+| Path | Path | Path of the epw file | string |
+
 
 ## Outputs
-
 | Name                      | ID             | Description                                                                                                  | Type    |
 | ------------------------- | -------------- | ------------------------------------------------------------------------------------------------------------ | ------- |
 | Latitude                  | Latitude       | Latitude in deg                                                                                              | float   |
@@ -31,6 +31,7 @@ Reading .epw weather files, given a local path
 | AmbientTemperatureCarrier | AmbTempCarrier | Hive.IO.EnergySystems.Air containing time resolved (hourly, i.e. 8760 entries) ambient temperature in deg C. | generic |
 | Timezone                  | Timezone       | Timezone of the location                                                                                     | integer |
 
+
 ## Example
 
 TODO: find this component in an example file / create an example file
@@ -39,8 +40,7 @@ TODO: find this component in an example file / create an example file
 
 - [[Input Environment Hive]]
 
-## Developer Info
+## Developer info
 
 - Assembly: `Hive.Core.epw_reader.ghpy`
-
 - Source: `src/Hive.Core/epw_reader/epw_reader.py`

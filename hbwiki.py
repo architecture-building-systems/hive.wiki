@@ -9,7 +9,7 @@ from io import open
 def main(badgerfile):
     badger_folder = os.path.abspath(os.path.dirname(badgerfile))
     print("badger_folder: {badger_folder}".format(**locals()))
-    with open(badgerfile, "r") as badger_fp:
+    with open(badgerfile, "r", encoding="utf-8") as badger_fp:
         badger_dict = json.load(badger_fp)
     assembly = badger_dict["name"] + ".ghpy"    
     for component in badger_dict["components"]:

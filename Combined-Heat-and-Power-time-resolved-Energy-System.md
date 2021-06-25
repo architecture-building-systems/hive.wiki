@@ -1,6 +1,6 @@
-| Icon                                                     | Name                                                | ID              | Category | Subcategory    |
-| -------------------------------------------------------- | --------------------------------------------------- | --------------- | -------- | -------------- |
-| ![icon](images/feature-description/chp_timeresolved.png) | Combined Heat and Power time resolved Energy System | ChpTimeResolved | [hive]   | Energy Systems |
+| Icon                                                                      | Name                                                | ID              | Category | Subcategory    |
+| ------------------------------------------------------------------------- | --------------------------------------------------- | --------------- | -------- | -------------- |
+| ![icon](images/feature-description/energysystems_combined_timeresult.png) | Combined Heat and Power time resolved Energy System | ChpTimeResolved | [hive]   | Energy Systems |
 
 
 ## Description

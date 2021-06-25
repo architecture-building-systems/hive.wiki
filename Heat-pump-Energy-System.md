@@ -1,6 +1,6 @@
-| Icon                                              | Name                    | ID             | Category | Subcategory    |
-| ------------------------------------------------- | ----------------------- | -------------- | -------- | -------------- |
-| ![icon](images/feature-description/simple_hp.png) | Heat pump Energy System | HeatPumpSimple | [hive]   | Energy Systems |
+| Icon                                                                     | Name                    | ID             | Category | Subcategory    |
+| ------------------------------------------------------------------------ | ----------------------- | -------------- | -------- | -------------- |
+| ![icon](images/feature-description/energysystems_heatpump_airsource.png) | Heat pump Energy System | HeatPumpSimple | [hive]   | Energy Systems |
 
 
 ## Description

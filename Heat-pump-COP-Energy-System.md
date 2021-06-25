@@ -1,6 +1,6 @@
-| Icon                                                  | Name                        | ID          | Category | Subcategory    |
-| ----------------------------------------------------- | --------------------------- | ----------- | -------- | -------------- |
-| ![icon](images/feature-description/simple_hp-cop.png) | Heat pump COP Energy System | HpCopSimple | [hive]   | Energy Systems |
+| Icon                                                               | Name                        | ID          | Category | Subcategory    |
+| ------------------------------------------------------------------ | --------------------------- | ----------- | -------- | -------------- |
+| ![icon](images/feature-description/energysystems_heatpump_COP.png) | Heat pump COP Energy System | HpCopSimple | [hive]   | Energy Systems |
 
 
 ## Description

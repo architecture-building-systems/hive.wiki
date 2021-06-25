@@ -1,6 +1,6 @@
-| Icon                                                       | Name                     | ID                | Category | Subcategory |
-| ---------------------------------------------------------- | ------------------------ | ----------------- | -------- | ----------- |
-| ![icon](images/feature-description/orientation_factor.png) | Solar Orientation Factor | OrientationFactor | [hive]   | Solar       |
+| Icon                                                            | Name                     | ID                | Category | Subcategory |
+| --------------------------------------------------------------- | ------------------------ | ----------------- | -------- | ----------- |
+| ![icon](images/feature-description/solar_OrientationFactor.png) | Solar Orientation Factor | OrientationFactor | [hive]   | Solar       |
 
 
 ## Description

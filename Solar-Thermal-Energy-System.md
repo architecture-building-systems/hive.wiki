@@ -1,6 +1,6 @@
-| Icon                                                         | Name                        | ID                 | Category | Subcategory |
-| ------------------------------------------------------------ | --------------------------- | ------------------ | -------- | ----------- |
-| ![icon](images/feature-description/simple_solar_thermal.png) | Solar Thermal Energy System | SolarThermalSimple | [hive]   | Solar       |
+| Icon                                                       | Name                        | ID                 | Category | Subcategory |
+| ---------------------------------------------------------- | --------------------------- | ------------------ | -------- | ----------- |
+| ![icon](images/feature-description/solar_solarthermal.png) | Solar Thermal Energy System | SolarThermalSimple | [hive]   | Solar       |
 
 
 ## Description
@@ -10,9 +10,9 @@ Calculates the total yield of a solar thermal collector using simplified equatio
 ## Inputs
 | Name               | ID    | Description                                                                                                                                                                                                                    | Type  |
 | ------------------ | ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----- |
-| Global_Irradiation | G     | Global horizontal irradiation, in [kWh/mÂ²]                                                                                                                                                                                    | float |
+| Global_Irradiation | G     | Global horizontal irradiation, in [kWh/m²]                                                                                                                                                                                     | float |
 | FormFactor         | F_F   | Form factor, also known as orientation factor, that defines how much of the global annual irradiation is effectively used, depending on the angle of the Solar thermal collector. Fractional value [0.0, >1.0]. (Default: 1.0) | float |
-| SurfaceArea        | A     | Solar thermal collector surface are in [mÂ²]. (Default: 1.0)                                                                                                                                                                   | float |
+| SurfaceArea        | A     | Solar thermal collector surface are in [m²]. (Default: 1.0)                                                                                                                                                                    | float |
 | STEfficiency       | eta_K | Thermal efficiency of collector, fractional value [0.0, 1.0]. (Default: 0.15)                                                                                                                                                  | float |
 | DistributionLosses | R_V   | Distribution losses coefficient. Fractional [0.0, 1.0]. (Default: 0.75)                                                                                                                                                        | float |
 
