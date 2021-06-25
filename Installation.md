@@ -41,3 +41,8 @@ Click "Close" to end the installation. Hive should be present in the Grasshopper
 ## Manual installation
 
 to do
+
+
+## Problems?
+
+Check out the [[Troubleshooting]] section.
