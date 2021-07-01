@@ -43,7 +43,7 @@ When opening the building input form (hizard), the grasshopper script will re-ru
 
 ## Found a bug?
 
-Let us know! Create an issue on github and describe with images:
+Let us know! Create an issue and use the "Bug report" template on github and describe with images:
 
 - hive release version, rhino version
 - expected result
