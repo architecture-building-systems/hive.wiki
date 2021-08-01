@@ -8,7 +8,6 @@
 Calculates time resolved consumed fuel, operating cost and carbon emissions of a boiler to meet heating loads.
 
 ## Inputs
-
 | Name              | ID   | Description                                                                       | Type  |
 | ----------------- | ---- | --------------------------------------------------------------------------------- | ----- |
 | heating_loads     | htg  | Heating loads, time resolved [kWh/h]                                              | float |
@@ -16,13 +15,14 @@ Calculates time resolved consumed fuel, operating cost and carbon emissions of a
 | carrier_emissions | CO2  | Carbon emissions of energy carrier time resolved [kgCO2/kWheq.]                   | float |
 | efficiency        | eta  | Efficiency of boiler, time resolved [-/h]. Could change depending on supply temp. | float |
 
-## Outputs
 
+## Outputs
 | Name         | ID     | Description                                   | Type  |
 | ------------ | ------ | --------------------------------------------- | ----- |
 | gas_consumed | gas    | Total gas consumed [kWh eq.]                  | float |
 | cost         | cost   | Total operation cost [CHF/h]                  | float |
 | carbon       | carbon | Total operation carbon emissions [kgCO2eq./h] | float |
+
 
 ## Example
 

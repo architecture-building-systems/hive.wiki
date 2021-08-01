@@ -8,14 +8,12 @@
 Adaptive thermal comfort temperature as a function of ambient air temperature. Source: PLEA Notes 3 - Thermal Comfort. Auliciems and Szokolay 2007.
 
 ## Inputs
-
 | Name            | ID  | Description                                                               | Type  |
 | --------------- | --- | ------------------------------------------------------------------------- | ----- |
 | Air temperature | T_e | Average ambient air temperature in °C, either hourly or averaged monthly. | float |
 
 
 ## Outputs
-
 | Name                     | ID      | Description                                                                 | Type  |
 | ------------------------ | ------- | --------------------------------------------------------------------------- | ----- |
 | Thermal comfort          | T_n     | Mean adaptive thermal comfort temperature in °C.                            | float |
