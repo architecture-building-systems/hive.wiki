@@ -7,6 +7,10 @@ If it still does not work, please contact us via e-mail (waibel@arch.ethz.ch).
 
 ## General Usage
 
+Reinstalling Hive might solve some issues, so always a good place to start!
+
+---
+
 ### Grasshopper SDK version / compatibility warning
 
 #### Issue
@@ -18,6 +22,8 @@ You may get an warning such as "GH library components were developed against a n
 - Upgrade Rhino 6 to the latest version (6.34 as of writing) as hive will be compiled against this version of the grasshopper SDK.
 - Use Rhino 7
 
+---
+
 ### Shading mask dome for solar calculations is all obstructed
 
 #### Issue
@@ -27,6 +33,8 @@ The dome used for rapid solar calculations may appear all obstructed even though
 #### Solution
 
 - Make sure that the point that the sky dome is pointing towards is placed outside of the building. Otherwise may interpret that point is inside and therefore fully obstructed.
+
+---
 
 ### Hive resimulates every time I look at the building parameters
 
@@ -40,6 +48,8 @@ When opening the building input form (hizard), the grasshopper script will re-ru
 - Workaround is to disable the HiveInputs component for now and only enable it when you want to simulate.
 
 ![](images/troubleshooting/resimulate-disable-hiveinputs.png)
+
+---
 
 ## Found a bug?
 
