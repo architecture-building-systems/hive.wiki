@@ -24,6 +24,7 @@ Heating, cooling and electricity demand calculation based on SIA 380
 | G value with sunscreen           | gValueTotal            | G value total including sunscreen ('Sonnenschutz') of windows                                                                                                                 | float   |
 | Setpoint sunscreen               | SetpointSunscreen      | Shading setpoint for activating sunscreen of windows, in W/m^2                                                                                                                | float   |
 | Run obstructed solar simulation? | RunObstructed?         | Boolean to indicate if an obstructed solar simulation is conducted. True if yes.                                                                                              | boolean |
+| Run hourly?                      | RunHourly?             | Boolean to indicate if to run monthly or hourly simulations. True if hourly.                                                                                                  | boolean |
 | Use adaptive comfort?            | UseAdaptiveComfort?    | Boolean to indicate if adaptive comfort should be used instead of fixed setpoints. True if yes. Defaults to yes if setpoints_ub and setpoints_lb are null.                    | boolean |
 | Use natural ventilation?         | UseNaturalVentilation? | Boolean to indicate if natural ventilation should be considered (True) or not (False).                                                                                        | boolean |
 
