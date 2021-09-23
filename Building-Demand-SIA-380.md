@@ -27,6 +27,7 @@ Heating, cooling and electricity demand calculation based on SIA 380
 | Run hourly?                      | RunHourly?             | Boolean to indicate if to run monthly or hourly simulations. True if hourly.                                                                                                  | boolean |
 | Use adaptive comfort?            | UseAdaptiveComfort?    | Boolean to indicate if adaptive comfort should be used instead of fixed setpoints. True if yes. Defaults to yes if setpoints_ub and setpoints_lb are null.                    | boolean |
 | Use natural ventilation?         | UseNaturalVentilation? | Boolean to indicate if natural ventilation should be considered (True) or not (False).                                                                                        | boolean |
+| Use fixed time constant?         | UseFixedTimeConstant?  | Boolean to indicate if the fixed time constant from SIA 2024 should be used (True) or dynamically calculated based on capacities (False).                                     | boolean |
 
 
 ## Outputs
