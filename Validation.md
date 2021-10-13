@@ -6,7 +6,7 @@ The monthly loads have been compared to a comparable EnergyPlus simulation (via 
 
 The test case is a simple box of 5m x 5m x 3m simulated for monthly loads over year in the Zurich climate. See the grasshopper file for more details. Below are the results for the three differen simulators. Green = Hive, Blue = EnergyPlus / Honeybee, Red = SIA 380 tool.
 
-![Monthly Loads Validation with EnergyPlus (via Honeybee) and Linus Walker's SIA 380 component](images\validation\monthly-loads-validation.png)
+![Monthly Loads Validation with EnergyPlus (via Honeybee) and Linus Walker's SIA 380 component](images/validation/monthly-loads-validation.png)
 
 Setup:
 
@@ -25,4 +25,4 @@ Files ([mostly from this commit](https://github.com/architecture-building-system
 
 ## Solar Potentials
 
-The solar potentials have been validated with Daysim, Energyplus, and Radiance. Further information can be found in  [Waibel et. al., "Efficient time-resolved 3D solar potential modelling", *Solar Energy*, 2017.](https://linkinghub.elsevier.com/retrieve/pii/S0038092X17309349)
+The solar potentials have been validated with Daysim, Energyplus, and Radiance. Further information can be found in  [Waibel et. al., "Efficient time-resolved 3D solar potential modelling", *Solar Energy*, 2017](https://doi.org/10.1016/j.solener.2017.10.054).
