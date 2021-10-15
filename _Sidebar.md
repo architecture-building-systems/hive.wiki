@@ -9,3 +9,7 @@
 [[Tutorials]]
 
 [[Troubleshooting]]
+
+[[Developer documentation]]
+
+[[Validation]]
