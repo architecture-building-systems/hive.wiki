@@ -2,7 +2,7 @@ The typical Hive workflow has been compared to commonly used building simulation
 
 ## Monthly Loads
 
-The monthly loads have been compared to a comparable EnergyPlus simulation (via the Honeybee plugin) and full SIA 380 demand calculation using [this tool](https://github.com/architecture-building-systems/sia_380-1-full_version) (currently A/S private repo)
+The monthly loads have been compared to a comparable EnergyPlus simulation (via the Honeybee plugin) and full SIA 380 demand calculation using [this tool](https://github.com/architecture-building-systems/sia_380-1-full_version).
 
 The test case is a simple box of 5m x 5m x 3m simulated for monthly loads over year in the Zurich climate. See the grasshopper file for more details. Below are the results for the three differen simulators. Green = Hive, Blue = EnergyPlus / Honeybee, Red = SIA 380 tool.
 
@@ -14,7 +14,7 @@ Setup:
 - Rhino v6
 - Honeybee v0.0.63, Ladybug 0.0.66
 - EnergyPlus v8.9
-- SIA 380 Tool from [this commit](https://github.com/architecture-building-systems/sia_380-1-full_version/commit/8a26d794404b04c95872959df6fa4f9c2b811092) (currently A/S private repo)
+- SIA 380 Tool from [this commit](https://github.com/architecture-building-systems/sia_380-1-full_version/commit/8a26d794404b04c95872959df6fa4f9c2b811092) 
 
 Files ([mostly from this commit](https://github.com/architecture-building-systems/hive/tree/c1586c364cab2fb24426749db5fb1a108dc9f655)):
 
