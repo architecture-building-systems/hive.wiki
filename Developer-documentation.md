@@ -16,7 +16,7 @@ Hive.IO:
     - pyyaml
     - jsonschema
 
-Setup (see the [dedicated readme](https://github.com/architecture-building-systems/hive/blob/master/setup/readme.md)):
+Setup (see the [dedicated readme](https://github.com/architecture-building-systems/hive/blob/master/setup/README.md)):
 - MSBuild (installed with Visual Studio, assumes v2019 Community)
 - [NSIS](https://nsis.sourceforge.io/Download)
 - [Solar model](https://github.com/christophwaibel/GH_Solar_V2) (the `dll` and `gha` are already deposited here in Hive, but the repo is where you could get the newest version)
