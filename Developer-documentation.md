@@ -5,10 +5,6 @@
 Rhino / Grasshopper (at least v6)
 - We need the RhinoCommon.dll and Grasshopper.dll
 
-Hive.Core:
-- Python 2.7
-- IronPython 2.7.8
-
 Hive.IO:
 - .NET Framework v4.5
 - Nuget Packages (check [packages.config](https://github.com/architecture-building-systems/hive/blob/master/src/Hive.IO/Hive.IO/packages.config) for more details):
