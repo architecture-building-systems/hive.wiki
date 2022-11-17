@@ -35,6 +35,18 @@ The wiki is part of a separate repo called `hive.wiki`, as this is not part of t
 
 Youu can either edit wiki pages on Github directly or [locally by pushing changes to the hive.wiki repo](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages#adding-or-editing-wiki-pages-locally). For the latter, keep in mind that there is only a master branch (so no pull requests) and you can commit directly there. Refer to [the Github Docs](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis) for how to setup, organise pages, add/edit pages, etc. 
 
+## Conduit
+
+The code of the custom fork of Conduit which is used in Hive can be found on this BitBucket repository: https://bitbucket.org/architecture-building-systems/conduit-hive/src/master/
+
+### Clone
+
+Clone the conduit-hive repository to the same parent directory as the hive repository, e.g. if your Hive source folder is located at /GitHub/hive, make sure its something like /GitHub/conduit-hive. Otherwise, the relative paths will not line up in the post-build events.
+
+### Building new Hive.ProvingGround.Conduit.gha
+
+The post-build events of the Hive conduit project solution are setup to automatically copy the new .gha file to the hive/setup folder and to the Grasshopper/Library/Hive folder (basically installing the new version in Grasshopper) for quicker & easier development.  
+
 ## Main architecture
 
 ## Where to find what
