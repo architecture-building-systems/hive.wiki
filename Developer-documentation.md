@@ -39,7 +39,7 @@ Youu can either edit wiki pages on Github directly or [locally by pushing change
 
 The code of the custom fork of Conduit which is used in Hive can be found on this BitBucket repository: https://bitbucket.org/architecture-building-systems/conduit-hive/src/master/
 
-### Clone
+### Setup
 
 Clone the conduit-hive repository to the same parent directory as the hive repository, e.g. if your Hive source folder is located at /GitHub/hive, make sure its something like /GitHub/conduit-hive. Otherwise, the relative paths will not line up in the post-build events.
 
