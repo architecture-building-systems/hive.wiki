@@ -6,7 +6,7 @@ The monthly loads have been compared to a comparable EnergyPlus simulation (via 
 
 The test case is a simple box of 5m x 5m x 3m simulated for monthly loads over year in the Zurich climate. See the grasshopper file for more details. Below are the results for the three differen simulators. Green = Hive, Blue = EnergyPlus / Honeybee, Red = SIA 380 tool.
 
-Thanks Maxence Ryan (@maxenceryan) for this study!
+Thanks Maxence Ryan ([@maxenceryan](https://github.com/maxenceryan)) for this study!
 
 ![Monthly Loads Validation with EnergyPlus (via Honeybee) and Linus Walker's SIA 380 component](images/validation/monthly-loads-validation.png)
 
@@ -31,7 +31,7 @@ Monthly heating loads from Hive 1.16 have been compared to [Bombyx 2.0.8](https:
 
 ![image](https://user-images.githubusercontent.com/21927657/213534629-2ea4244e-0504-475d-9fc3-c8a6259f140c.png)
 
-Thanks Pedram Mirabian (@pedrammrbn) for this study! 
+Thanks Pedram Mirabian ([@pedrammrbn](https://github.com/pedrammrbn)) for this study! 
 
 ## Solar Potentials
 
