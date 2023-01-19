@@ -1,10 +1,12 @@
 The typical Hive workflow has been compared to commonly used building simulation tool to assess how reliable it is.
 
-## Monthly Loads
+## Monthly Loads v1: Hive, EnergyPlus, Sia380/1
 
 The monthly loads have been compared to a comparable EnergyPlus simulation (via the Honeybee plugin) and full SIA 380 demand calculation using [this tool](https://github.com/architecture-building-systems/sia_380-1-full_version).
 
 The test case is a simple box of 5m x 5m x 3m simulated for monthly loads over year in the Zurich climate. See the grasshopper file for more details. Below are the results for the three differen simulators. Green = Hive, Blue = EnergyPlus / Honeybee, Red = SIA 380 tool.
+
+Thanks Maxence Ryan (@maxenceryan) for this study!
 
 ![Monthly Loads Validation with EnergyPlus (via Honeybee) and Linus Walker's SIA 380 component](images/validation/monthly-loads-validation.png)
 
@@ -22,6 +24,14 @@ Files ([mostly from this commit](https://github.com/architecture-building-system
 - [EPW](https://github.com/architecture-building-systems/hive/blob/c1586c364cab2fb24426749db5fb1a108dc9f655/tests/Hive.Core/sia380/A-S-SIA380-Data/Zurich-hour_historic.epw)
 - [Grasshopper File](https://github.com/architecture-building-systems/hive/blob/c1586c364cab2fb24426749db5fb1a108dc9f655/tests/Hive.Core/sia380/hourly_demand_shoebox_5x5x3.gh)
 - [SIA 380 Tool Input and Output Files](https://github.com/architecture-building-systems/hive/tree/c1586c364cab2fb24426749db5fb1a108dc9f655/tests/Hive.Core/sia380/A-S-SIA380-Data)
+
+## Monthly Loads v2: Hive, Bombyx, Sia380/1
+
+Monthly heating loads from Hive 1.16 have been compared to Bombyx 2.0.8 and a custom ghpython script based on the SIA380/1 norm (not the same sia380 code as in the validation above!). We can see that something is off in the bespoke Bombyx version.
+
+![image](https://user-images.githubusercontent.com/21927657/213534629-2ea4244e-0504-475d-9fc3-c8a6259f140c.png)
+
+Thanks Pedram Mirabian (@pedrammrbn) for this study! 
 
 ## Solar Potentials
 
