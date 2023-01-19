@@ -31,6 +31,10 @@ Monthly heating loads from Hive 1.16 have been compared to [Bombyx 2.0.8](https:
 
 ![image](https://user-images.githubusercontent.com/21927657/213534629-2ea4244e-0504-475d-9fc3-c8a6259f140c.png)
 
+[Files in this commit](eb859af68f5554f8f37a04bbd49a71b634ca7e24)
+- [Rhino 3d file](tests/BombyxComparison/Validation & Comparison.3dm)
+- [Grasshopper file](tests/BombyxComparison/Validation & Comparison.gh)
+
 Thanks Pedram Mirabian ([@pedrammrbn](https://github.com/pedrammrbn)) for this study! 
 
 ## Solar Potentials
