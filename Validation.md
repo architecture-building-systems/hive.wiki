@@ -27,7 +27,7 @@ Files ([mostly from this commit](https://github.com/architecture-building-system
 
 ## Monthly Loads v2: Hive, Bombyx, Sia380/1
 
-Monthly heating loads from Hive 1.16 have been compared to Bombyx 2.0.8 and a custom ghpython script based on the SIA380/1 norm (not the same sia380 code as in the validation above!). We can see that something is off in the bespoke Bombyx version.
+Monthly heating loads from Hive 1.16 have been compared to [Bombyx 2.0.8](https://www.food4rhino.com/en/app/bombyx) and a custom ghpython script based on the SIA380/1 norm (not the same sia380 code as in the validation above!). We can see that something is off in the bespoke Bombyx version.
 
 ![image](https://user-images.githubusercontent.com/21927657/213534629-2ea4244e-0504-475d-9fc3-c8a6259f140c.png)
 
